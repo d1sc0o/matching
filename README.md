@@ -1,6 +1,6 @@
 <div align=center>
 
-# $${\color{#fff356} ⊹ ࣪ ˖ \space MATCHING \space WITH \space xxangel-xxx \space ON \space GIT \space !! \space ⋆.˚}$$
+# $${\color{#fff356} ⊹ ࣪ ˖ \space MATCHING \space WITH \space xangel-xxx \space ON \space GIT \space !! \space ⋆.˚}$$
 
 $${\color{#ffa500} ☀︎ \space hi \space im \space the \space orange \space cat \space ! \space ≽(•⩊ •マ≼}$$
 
@@ -44,6 +44,12 @@ $${\color{#c30f16} .𖥔 ݁  \space c+h \space and \space interactions \space en
 ☀︎ ₊˚ ┊ not mentally stable, not diagnosed with anything.
 
 ☀︎ ₊˚ ┊ mitski , alex g, the crane wives , and msi (music only) are some of my favorite artists.
+
+☀︎ ₊˚ ┊ also i have some small typin quirks... double letters , commas in spaces , and not nessesarily a quirk but i say ok a LOT. yeah its purposeful
+
+(exs : bbro i can't do tthis PLS | | hi ok ,, also i like colors !)
+
+p. s. sometimes i purposefully don't make sense it's funny to me ok...
 </details>
 
 <details>
