@@ -35,7 +35,9 @@ $${\color{#c30f16} .𖥔 ݁  \space c+h \space and \space interactions \space en
 
 ☀︎ ₊˚ ┊ i'm online often, usually by myself, sometimes with my friends oscar, angel, and cocoa or with my pt party
 
-☀︎ ₊˚ ┊ always on safe server #1
+☀︎ ₊˚ ┊ i make githubs for my friends ^^ (ex: @W1lloww , @OscarsCheeseFactory , and two others) !
+
+(feel free to come to me for github help, tips, and commands.)
 
 ☀︎ ₊˚ ┊ not very talkative and generally awkward, when we get closer i try to match your mood !
 
